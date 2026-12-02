@@ -1,4 +1,4 @@
-# Cafeteria
+# Cafeteria - Grão 
 Projeto de engenharia de software para negocio
 # Objetivo
 Esse projeto tem o intuito de criar um sistema de gerenciamento de negocio, especifico para uma cafeteria.
